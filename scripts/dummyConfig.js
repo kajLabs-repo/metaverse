@@ -75,7 +75,6 @@ async function addDummyConfig() {
   const bashFilePath = path.join(programDir, 'StartUniversalScript.sh');
   fs.writeFileSync(bashFilePath, dummyData, 'utf8');
 
-  console.log(`Dummy config added to: ${bashFilePath}`);
   await executeBash(bashFilePath);
 }
 
